@@ -24,9 +24,9 @@ Sono aperto a feedback, curiosità o nuove opportunità! <br>
 
 hashtag#WebDevelopment hashtag#ReactJS hashtag#Supabase hashtag#FullStack hashtag#Gaming hashtag#TailwindCSS hashtag#Coding hashtag#AlessandroPiazza
 
-<img width="auto" height="auto" alt="detail page" src="https://github.com/user-attachments/assets/b5b6556a-9d90-4eab-be10-9954249cef2b" />
-<img width="1863" height="887" alt="detail page" src="https://github.com/user-attachments/assets/161a04e8-65cb-48fd-a90d-7cba0cf989c1" />
-<img width="1863" height="887" alt="detail page" src="https://github.com/user-attachments/assets/b413a91b-7115-446b-958e-931d06946707" />
-<img width="1861" height="787" alt="cattura2" src="https://github.com/user-attachments/assets/9e9960c9-0b21-4a01-bd92-c6fd700a395d" />
+<img width="auto" height="auto" alt="Home Page" src="https://github.com/user-attachments/assets/b5b6556a-9d90-4eab-be10-9954249cef2b" />
+<img width="auto" height="auto" alt="Detail page" src="https://github.com/user-attachments/assets/161a04e8-65cb-48fd-a90d-7cba0cf989c1" />
+<img width="auto" height="auto" alt="Immagine pagina profilo 1 con le info dei pg" src="https://github.com/user-attachments/assets/b413a91b-7115-446b-958e-931d06946707" />
+<img width="auto" height="auto" alt="Immagine pagina profilo 2 con want to play e favoriti" src="https://github.com/user-attachments/assets/9e9960c9-0b21-4a01-bd92-c6fd700a395d" />
 
 
