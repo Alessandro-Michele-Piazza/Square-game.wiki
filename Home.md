@@ -2,7 +2,7 @@ Da zero a Full-Stack: ecco Square Games 🎮
 <br>
 Sono felice di presentare Square Games, il mio ultimo progetto web che mette insieme gaming, community e tecnologia.
 
-Non è solo una vetrina di videogiochi, ma una piattaforma interattiva completa dove l'utente può gestire il proprio profilo, recensire titoli e salvare i preferiti.
+Non è solo una vetrina di videogiochi, ma una piattaforma interattiva completa dove l'utente può gestire il proprio profilo, recensire titoli, salvare i preferiti e creare una Want to play list!
 <br>
 
 Cosa ho imparato e implementato in questo progetto:
