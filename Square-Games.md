@@ -66,11 +66,11 @@ Sono aperto a feedback, curiosità o nuove opportunità.
 
 #WebDevelopment #ReactJS #Supabase #FullStack #Gaming #CSS #Coding #AlessandroPiazza
 
-<img width="auto" height="886" alt="preview1_sito_square_games" src="https://github.com/user-attachments/assets/86ce3ed4-2c4f-482e-93e0-4774b8f1e218" />
+<img width="1080" height="auto" alt="preview1_sito_square_games" src="https://github.com/user-attachments/assets/86ce3ed4-2c4f-482e-93e0-4774b8f1e218" />
 
 
-<img width="auto" height="885" alt="preview2_sito_square_games" src="https://github.com/user-attachments/assets/1cc78a50-a138-437d-bb56-fa30c50ec93e" />
+<img width="1080" height="auto" alt="preview2_sito_square_games" src="https://github.com/user-attachments/assets/1cc78a50-a138-437d-bb56-fa30c50ec93e" />
 
 
-<img width="auto" height="883" alt="preview3_sito_square_games" src="https://github.com/user-attachments/assets/c178b476-4ef1-4ab6-acd1-a3375fc3b5c1" />
+<img width="1080" height="auto" alt="preview3_sito_square_games" src="https://github.com/user-attachments/assets/c178b476-4ef1-4ab6-acd1-a3375fc3b5c1" />
 
